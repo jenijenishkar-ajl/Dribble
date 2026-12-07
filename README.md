@@ -1,4 +1,4 @@
-#EX NO:8 Project Responsive Web Design using Bootstrap
+EX NO:8 Project Responsive Web Design using Bootstrap
 ## Date:04-12-2026
 
 ## AIM:
